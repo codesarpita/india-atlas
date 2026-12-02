@@ -360,9 +360,4 @@ so any such fix should be localized to one file.
 5. Describe which section of this README (if any) needs updating alongside
    your change (e.g. "How to add a new state").
 
-## License
-
-This project is provided as-is for civic/educational use. No license for any
-underlying government data is implied — verify licensing terms of any real
-dataset you integrate (e.g. Census of India, NCRB, UDISE+) before
-redistributing derived data.
+Add mit licence
